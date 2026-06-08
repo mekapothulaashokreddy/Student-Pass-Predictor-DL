@@ -1,3 +1,5 @@
+🚀 Built a Deep Learning model to predict student performance using TensorFlow & Keras.
+
 # 🎓 Student Pass Predictor (Deep Learning)
 
 ## 📌 Project Overview
